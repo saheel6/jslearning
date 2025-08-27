@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <input id="i1" type="text">
+     <button onclick="show()">submit </button>
+    <h1>null</h1>
+
+     <script>
+
+        function show(){
+
+            res=document.querySelector('#i1')
+            hh=document.querySelector('h1')
+
+            hh.textContent=res.value
+        }
+     </script>
+</body>
+</html>

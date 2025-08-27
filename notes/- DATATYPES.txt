@@ -1,0 +1,157 @@
+-> DATATYPES
+
+1) Number  =  10,-10,0.5,10.5,10e3 ( number datatype consist of integer,float,expinential,whole)
+
+2) String  =  "," , "apple" , "12" (zero or more chars weapped with quotes)
+
+   slice : 
+
+3) boolean =  true or false
+
+4) object  =  {key:value} , {name:'ajith',age:20}
+
+5) array   =  [elements] , [1,2,3,"apple"]
+
+6) parseint = convert any type of number into integer
+
+7) parsefloat = conver any type of number into float
+
+
+
+-> IDENTIFIERS
+
+1) name must start with alphabet or unserscore
+
+2) following chars can be alphabets,digits,$,
+
+
+
+
+
+
+-> OPERATORS
+
+1) arithematic
+
+2) comparison == , === , != , !==
+
+3) Logical
+
+4)membership
+
+5) type
+
+
+
+
+
+
+-> LOOPING STATEMENTS
+
+1) while
+
+2) do while
+
+3) for
+
+   a) for-in (object)
+   b) for-of(array)
+
+
+
+
+
+
+-> CONDITIONAL STATEMENTS
+
+1 )if
+
+2) if-else
+
+3) if-else if-else
+
+4) nested if
+
+5) switch
+
+
+
+
+
+-> FUNCTION
+
+1) arrow function
+
+
+
+
+-> CLASS
+
+class classname{
+  members
+}
+
+ob=new classname()
+
+
+
+
+-> ARRAY
+
+forEach
+
+map
+
+array redice methid is used to reduce array elements in to single value
+
+
+
+
+-> DOM manupulation method
+
+
+
+   document.getElementBId('id')
+
+   document.getElementByClass('class name')
+
+   documnet.getElementByTagName('tag')
+
+   document.querySelector()
+
+   document.querySelctorAll()
+
+
+
+
+
+
+multithreading
+
+eg=python
+
+- javascript is  single threaded language by default but it can become a multithreaded language with the help of web api
+
+- 
+
+
+-> FETCH
+
+fetch('url',{
+method:'GET',
+headers:{
+content-type}
+})
+
+
+
+-> JAVASCRIPT PROMISE CLASS
+
+   - promise class is defined for storing future values/data in its objects
+
+
+   resolve state - if i win the lottery i will buy a car
+
+   reject state - else will not buy a car
+
+   
